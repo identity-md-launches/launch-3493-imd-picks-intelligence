@@ -1,0 +1,6 @@
+{
+  "note": "Owner setting: write the IMDPicks address and its deploy block here after deploying contracts/src/IMDPicks.sol to Ethereum mainnet (see README). Payments stay closed while address is null.",
+  "chainId": 1,
+  "address": null,
+  "deployBlock": null
+}
